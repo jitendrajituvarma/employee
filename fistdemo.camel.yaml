@@ -1,0 +1,6 @@
+- route:
+    id: route505b
+    nodePrefixId: route8d8
+    from:
+      id: from12d2
+      uri: kamelet:http-source
